@@ -130,7 +130,8 @@
       "Bash(git add:*)",
       "Bash(git commit:*)",
       "Bash(git worktree add:*)",
-      "Bash(gh repo list:*)"
+      "Bash(gh repo list:*)",
+      "Bash(gh search:*)"
     ],
     "ask": [
       "Bash(git rm:*)"
